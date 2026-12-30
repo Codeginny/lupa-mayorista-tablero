@@ -6,7 +6,6 @@ WITH eventos AS (
     GROUP BY fecha_id
 )
 SELECT d.periodo           AS "Período",
-       d.etiqueta          AS "Mes",
        d.anio_movil_etiqueta AS "Año móvil",
        sum(h.ventas_corrientes) FILTER (WHERE c.canal = 'online') / sum(h.ventas_corrientes)
                            AS "Participación online",
@@ -15,5 +14,5 @@ FROM hecho_ventas_canal AS h
 JOIN dim_fecha AS d USING (fecha_id)
 JOIN dim_canal AS c USING (canal_id)
 LEFT JOIN eventos AS e USING (fecha_id)
-GROUP BY d.periodo, d.etiqueta, d.anio_movil_etiqueta, e.evento
+GROUP BY d.periodo, d.anio_movil_etiqueta, e.evento
 ORDER BY d.periodo

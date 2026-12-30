@@ -1,6 +1,5 @@
 -- T02 | Ventas por rubro, mes y formato, con su participación en el mes | Rubros
 SELECT d.periodo           AS "Período",
-       d.etiqueta          AS "Mes",
        d.anio_movil_etiqueta AS "Año móvil",
        f.nombre            AS "Formato",
        r.nombre            AS "Rubro",

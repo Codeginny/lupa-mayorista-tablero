@@ -1,7 +1,9 @@
 -- T01 | Ventas por mes y formato, con variación interanual, tendencia e IPC | Resumen · Supermercado contra mayorista
 -- Una fila por mes y formato (96). Looker Studio lee mejor tablas planas: sin claves, con nombres legibles.
+-- Sin columna «nov 2022»: Google Sheets lee esas etiquetas a veces como fecha y a veces como texto.
+-- Looker Studio arma la etiqueta del mes con el formato de «Período».
 WITH base AS (
-    SELECT d.periodo, d.etiqueta, d.anio_movil_etiqueta, f.formato_id, f.nombre AS formato,
+    SELECT d.periodo, d.anio_movil_etiqueta, f.formato_id, f.nombre AS formato,
            v.ventas_corrientes, v.ventas_constantes, v.indice_desestacionalizado,
            avg(v.indice_desestacionalizado) OVER (
                PARTITION BY v.formato_id ORDER BY v.fecha_id
@@ -17,7 +19,6 @@ WITH base AS (
     WINDOW w AS (PARTITION BY v.formato_id ORDER BY v.fecha_id)
 )
 SELECT periodo                    AS "Período",
-       etiqueta                   AS "Mes",
        anio_movil_etiqueta        AS "Año móvil",
        formato                    AS "Formato",
        ventas_corrientes          AS "Ventas corrientes (millones de $)",

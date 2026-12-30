@@ -48,7 +48,7 @@ Lienzo de 1200 px de ancho, fondo `#FAFAF7` y gráficos sobre `#FFFFFF` con bord
 | Bloque | Gráfico | Datos | Detalle |
 |---|---|---|---|
 | Mix de pagos | Columnas 100 % apiladas, una por año móvil, con filtro de formato | `pagos`: Año móvil × Participación, desglose por Medio de pago | Efectivo `#7E43A8`, débito `#B98100`, crédito `#2F7FC1`, otros `#D4507A`, en ese orden fijo. 2 px de separación entre segmentos |
-| Online por mes | Columnas | `online`: Mes × Participación online, desglose por Evento | Meses con Hot Sale o CyberMonday en violeta y el resto en gris. Línea de referencia en el promedio |
+| Online por mes | Columnas | `online`: Período × Participación online, desglose por Evento | Meses con Hot Sale o CyberMonday en violeta y el resto en gris. Línea de referencia en el promedio |
 | Calendario | Tabla | `calendario` | Evento, mes, detalle y columna «Verificado» |
 
 ### 4. Supermercado contra mayorista: «¿Hay pase al mayorista?»
@@ -63,7 +63,7 @@ Lienzo de 1200 px de ancho, fondo `#FAFAF7` y gráficos sobre `#FFFFFF` con bord
 
 - **Un solo eje por gráfico.** La inflación no va con doble eje: se compara en porcentaje sobre el mismo eje, o en su propio gráfico.
 - **Leyenda siempre que haya dos series o más**, arriba a la derecha. Etiquetas de datos sólo en el último punto o en la barra destacada.
-- **Porcentajes con un decimal**, montos en millones con separador de miles y fechas como «nov 2022».
+- **Porcentajes con un decimal**, montos en millones con separador de miles y fechas como «nov 2022». Las tablas no traen esa etiqueta: Sheets la leería a veces como fecha y a veces como texto. Se arma en Looker con el formato de `Período`.
 - **El color sigue a la entidad:** Supermercados siempre violeta y Autoservicios mayoristas siempre ámbar, en todas las páginas.
 
 ## Cómo armarlo
@@ -79,6 +79,8 @@ Lienzo de 1200 px de ancho, fondo `#FAFAF7` y gráficos sobre `#FFFFFF` con bord
    ```
 
    (cambiando el nombre del archivo en cada pestaña). El repo tiene que ser público para que `IMPORTDATA` lo pueda leer.
+4. Arriba aparece el aviso «Algunas fórmulas intentan enviar y recibir datos de terceros»: tocar **Permitir acceso**.
+5. En cada pestaña con `Período`, seleccionar la columna A y elegir **Formato → Número → Fecha**. Sheets importa la fecha como número de serie (44866) y Looker Studio la tomaría como número.
 
 ### 2. Las fuentes de datos (15 minutos)
 

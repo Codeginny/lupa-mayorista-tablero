@@ -1,6 +1,5 @@
 -- T03 | Ventas por medio de pago, mes y formato, con su participación en el mes | Canal y pagos
 SELECT d.periodo           AS "Período",
-       d.etiqueta          AS "Mes",
        d.anio_movil_etiqueta AS "Año móvil",
        f.nombre            AS "Formato",
        m.nombre            AS "Medio de pago",

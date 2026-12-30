@@ -1,33 +1,33 @@
-Período,Mes,Evento,Tipo,Detalle,Fuente,Verificado
-2022-11-01,nov 2022,CyberMonday,Comercio electrónico,"Edición 2022, entre fines de octubre y principios de noviembre",CACE (cybermonday.com.ar),A verificar
-2022-12-01,dic 2022,Aguinaldo,Ingresos,Segunda cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
-2022-12-01,dic 2022,Fiestas de fin de año,Fecha comercial,Navidad y Año Nuevo,Calendario,Sí
-2023-05-01,may 2023,Hot Sale,Comercio electrónico,"Edición 2023, en mayo",CACE (hotsale.com.ar),A verificar
-2023-06-01,jun 2023,Aguinaldo,Ingresos,Primera cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
-2023-06-01,jun 2023,Día del Padre,Fecha comercial,Tercer domingo de junio,Fecha fija por costumbre,Sí
-2023-08-01,ago 2023,Día del Niño,Fecha comercial,Tercer domingo de agosto,Fecha fija por costumbre,Sí
-2023-10-01,oct 2023,Día de la Madre,Fecha comercial,Tercer domingo de octubre,Fecha fija por costumbre,Sí
-2023-11-01,nov 2023,CyberMonday,Comercio electrónico,"Edición 2023, en noviembre, antes del balotaje del 19/11",CACE (cybermonday.com.ar),A verificar
-2023-12-01,dic 2023,Aguinaldo,Ingresos,Segunda cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
-2023-12-01,dic 2023,Fiestas de fin de año,Fecha comercial,Navidad y Año Nuevo,Calendario,Sí
-2024-05-01,may 2024,Hot Sale,Comercio electrónico,"Edición 2024, en mayo",CACE (hotsale.com.ar),A verificar
-2024-06-01,jun 2024,Aguinaldo,Ingresos,Primera cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
-2024-06-01,jun 2024,Día del Padre,Fecha comercial,Tercer domingo de junio,Fecha fija por costumbre,Sí
-2024-08-01,ago 2024,Día del Niño,Fecha comercial,Tercer domingo de agosto,Fecha fija por costumbre,Sí
-2024-10-01,oct 2024,Día de la Madre,Fecha comercial,Tercer domingo de octubre,Fecha fija por costumbre,Sí
-2024-11-01,nov 2024,CyberMonday,Comercio electrónico,4 al 6 de noviembre,https://www.iprofesional.com/economia/415513-cuando-es-cyber-monday-argentina-2024,Sí
-2024-12-01,dic 2024,Aguinaldo,Ingresos,Segunda cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
-2024-12-01,dic 2024,Fiestas de fin de año,Fecha comercial,Navidad y Año Nuevo,Calendario,Sí
-2025-05-01,may 2025,Hot Sale,Comercio electrónico,12 al 14 de mayo,https://www.c5n.com/economia/hot-sale-2025-que-el-12-mayo-es-una-fecha-clave-n200315,Sí
-2025-06-01,jun 2025,Aguinaldo,Ingresos,Primera cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
-2025-06-01,jun 2025,Día del Padre,Fecha comercial,Tercer domingo de junio,Fecha fija por costumbre,Sí
-2025-08-01,ago 2025,Día del Niño,Fecha comercial,Tercer domingo de agosto,Fecha fija por costumbre,Sí
-2025-10-01,oct 2025,Día de la Madre,Fecha comercial,Tercer domingo de octubre,Fecha fija por costumbre,Sí
-2025-11-01,nov 2025,CyberMonday,Comercio electrónico,3 al 5 de noviembre,https://www.c5n.com/economia/llega-una-nueva-edicion-cyber-monday-2025-cuando-arranca-y-cuantos-dias-dura-n218988,Sí
-2025-12-01,dic 2025,Aguinaldo,Ingresos,Segunda cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
-2025-12-01,dic 2025,Fiestas de fin de año,Fecha comercial,Navidad y Año Nuevo,Calendario,Sí
-2026-05-01,may 2026,Hot Sale,Comercio electrónico,11 al 13 de mayo,https://mercado.com.ar/agenda/cace-abrio-las-contrataciones-para-hot-sale-2026-previsto-del-11-al-13-de-mayo,Sí
-2026-06-01,jun 2026,Aguinaldo,Ingresos,Primera cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
-2026-06-01,jun 2026,Día del Padre,Fecha comercial,Tercer domingo de junio,Fecha fija por costumbre,Sí
-2026-08-01,ago 2026,Día del Niño,Fecha comercial,Tercer domingo de agosto,Fecha fija por costumbre,Sí
-2026-10-01,oct 2026,Día de la Madre,Fecha comercial,Tercer domingo de octubre,Fecha fija por costumbre,Sí
+Período,Evento,Tipo,Detalle,Fuente,Verificado
+2022-11-01,CyberMonday,Comercio electrónico,"Edición 2022, entre fines de octubre y principios de noviembre",CACE (cybermonday.com.ar),A verificar
+2022-12-01,Aguinaldo,Ingresos,Segunda cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
+2022-12-01,Fiestas de fin de año,Fecha comercial,Navidad y Año Nuevo,Calendario,Sí
+2023-05-01,Hot Sale,Comercio electrónico,"Edición 2023, en mayo",CACE (hotsale.com.ar),A verificar
+2023-06-01,Aguinaldo,Ingresos,Primera cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
+2023-06-01,Día del Padre,Fecha comercial,Tercer domingo de junio,Fecha fija por costumbre,Sí
+2023-08-01,Día del Niño,Fecha comercial,Tercer domingo de agosto,Fecha fija por costumbre,Sí
+2023-10-01,Día de la Madre,Fecha comercial,Tercer domingo de octubre,Fecha fija por costumbre,Sí
+2023-11-01,CyberMonday,Comercio electrónico,"Edición 2023, en noviembre, antes del balotaje del 19/11",CACE (cybermonday.com.ar),A verificar
+2023-12-01,Aguinaldo,Ingresos,Segunda cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
+2023-12-01,Fiestas de fin de año,Fecha comercial,Navidad y Año Nuevo,Calendario,Sí
+2024-05-01,Hot Sale,Comercio electrónico,"Edición 2024, en mayo",CACE (hotsale.com.ar),A verificar
+2024-06-01,Aguinaldo,Ingresos,Primera cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
+2024-06-01,Día del Padre,Fecha comercial,Tercer domingo de junio,Fecha fija por costumbre,Sí
+2024-08-01,Día del Niño,Fecha comercial,Tercer domingo de agosto,Fecha fija por costumbre,Sí
+2024-10-01,Día de la Madre,Fecha comercial,Tercer domingo de octubre,Fecha fija por costumbre,Sí
+2024-11-01,CyberMonday,Comercio electrónico,4 al 6 de noviembre,https://www.iprofesional.com/economia/415513-cuando-es-cyber-monday-argentina-2024,Sí
+2024-12-01,Aguinaldo,Ingresos,Segunda cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
+2024-12-01,Fiestas de fin de año,Fecha comercial,Navidad y Año Nuevo,Calendario,Sí
+2025-05-01,Hot Sale,Comercio electrónico,12 al 14 de mayo,https://www.c5n.com/economia/hot-sale-2025-que-el-12-mayo-es-una-fecha-clave-n200315,Sí
+2025-06-01,Aguinaldo,Ingresos,Primera cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
+2025-06-01,Día del Padre,Fecha comercial,Tercer domingo de junio,Fecha fija por costumbre,Sí
+2025-08-01,Día del Niño,Fecha comercial,Tercer domingo de agosto,Fecha fija por costumbre,Sí
+2025-10-01,Día de la Madre,Fecha comercial,Tercer domingo de octubre,Fecha fija por costumbre,Sí
+2025-11-01,CyberMonday,Comercio electrónico,3 al 5 de noviembre,https://www.c5n.com/economia/llega-una-nueva-edicion-cyber-monday-2025-cuando-arranca-y-cuantos-dias-dura-n218988,Sí
+2025-12-01,Aguinaldo,Ingresos,Segunda cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
+2025-12-01,Fiestas de fin de año,Fecha comercial,Navidad y Año Nuevo,Calendario,Sí
+2026-05-01,Hot Sale,Comercio electrónico,11 al 13 de mayo,https://mercado.com.ar/agenda/cace-abrio-las-contrataciones-para-hot-sale-2026-previsto-del-11-al-13-de-mayo,Sí
+2026-06-01,Aguinaldo,Ingresos,Primera cuota del sueldo anual complementario,"Ley 23.041 y Decreto 1078/84: el aguinaldo se paga en dos cuotas, en junio y en diciembre",Sí
+2026-06-01,Día del Padre,Fecha comercial,Tercer domingo de junio,Fecha fija por costumbre,Sí
+2026-08-01,Día del Niño,Fecha comercial,Tercer domingo de agosto,Fecha fija por costumbre,Sí
+2026-10-01,Día de la Madre,Fecha comercial,Tercer domingo de octubre,Fecha fija por costumbre,Sí
