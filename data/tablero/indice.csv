@@ -1,0 +1,7 @@
+codigo,pregunta,para,archivo,filas
+T01,"Ventas por mes y formato, con variación interanual, tendencia e IPC",Resumen · Supermercado contra mayorista,t01_ventas_mensual.csv,96
+T02,"Ventas por rubro, mes y formato, con su participación en el mes",Rubros,t02_rubros_mensual.csv,1008
+T03,"Ventas por medio de pago, mes y formato, con su participación en el mes",Canal y pagos,t03_medios_de_pago_mensual.csv,384
+T04,"Participación del canal online por mes en supermercados, con los eventos de comercio electrónico",Canal y pagos,t04_canal_online_mensual.csv,48
+T05,"Totales por año móvil y formato, con participación del mayorista",Resumen · Supermercado contra mayorista,t05_resumen_anual.csv,8
+T06,Calendario comercial con fuente y marca de verificado,Canal y pagos,t06_calendario_comercial.csv,32
