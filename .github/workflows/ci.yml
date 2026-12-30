@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -e '.[dev]'
+
+      - name: Estilo (ruff)
+        run: ruff check .
+
+      - name: Tests con cobertura
+        run: pytest --cov=lupa --cov-report=term-missing --cov-fail-under=85
+
+      - name: Los CSV limpios del repo salen de los crudos guardados
+        run: |
+          python -m lupa.limpiar
+          git diff --exit-code -- data/limpio
+
+      - name: Modelo en DuckDB con controles de calidad
+        run: python -m lupa.modelo
+
+      - name: Los resultados del repo salen de las preguntas
+        run: |
+          python -m lupa.preguntas
+          git diff --exit-code -- data/resultados data/tablero
