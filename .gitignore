@@ -1,0 +1,27 @@
+# Entorno virtual
+.venv/
+
+# Base de datos local (se regenera con el pipeline)
+*.duckdb
+*.duckdb.wal
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Configuración local y del editor
+.claude/
+CLAUDE.md
+.vscode/
+.idea/
+*.local.json
+
+# Entorno local
+.env
+.env.*
+!.env.example
