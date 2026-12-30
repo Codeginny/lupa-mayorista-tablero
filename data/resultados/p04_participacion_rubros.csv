@@ -1,0 +1,22 @@
+formato,rubro,grupo,participacion_inicial,participacion_final,cambio_pp,puesto
+Supermercados,Carnes,Alimentos y bebidas,0.11088,0.14198,3.109996,1
+Supermercados,Lácteos,Alimentos y bebidas,0.105742,0.112061,0.631911,2
+Supermercados,Panadería,Alimentos y bebidas,0.036446,0.041718,0.527107,3
+Supermercados,Verdulería y frutería,Alimentos y bebidas,0.043322,0.046743,0.342121,4
+Supermercados,Artículos de limpieza y perfumería,Otros rubros,0.130033,0.132258,0.222458,5
+Supermercados,Otros,Otros rubros,0.070506,0.072157,0.1651,6
+Supermercados,Alimentos preparados y rotisería,Alimentos y bebidas,0.010267,0.011657,0.138981,7
+Supermercados,"Indumentaria, calzado y textiles para el hogar",Otros rubros,0.022056,0.021705,-0.035161,8
+Supermercados,Almacén,Alimentos y bebidas,0.272183,0.268272,-0.391143,9
+Supermercados,Bebidas,Alimentos y bebidas,0.132074,0.109745,-2.232902,10
+Supermercados,Electrónicos y artículos para el hogar,Otros rubros,0.066491,0.041706,-2.478468,11
+Autoservicios mayoristas,Almacén,Alimentos y bebidas,0.423679,0.440932,1.725295,1
+Autoservicios mayoristas,Carnes,Alimentos y bebidas,0.021943,0.033421,1.147749,2
+Autoservicios mayoristas,Otros,Otros rubros,0.06048,0.066881,0.640097,3
+Autoservicios mayoristas,Panadería,Alimentos y bebidas,0.002492,0.003134,0.064137,4
+Autoservicios mayoristas,"Indumentaria, calzado y textiles para el hogar",Otros rubros,0.001302,0.001703,0.040113,5
+Autoservicios mayoristas,Verdulería y frutería,Alimentos y bebidas,0.002333,0.002315,-0.001821,6
+Autoservicios mayoristas,Lácteos,Alimentos y bebidas,0.054961,0.050471,-0.448986,7
+Autoservicios mayoristas,Electrónicos y artículos para el hogar,Otros rubros,0.033653,0.025683,-0.796972,8
+Autoservicios mayoristas,Bebidas,Alimentos y bebidas,0.126956,0.118809,-0.814683,9
+Autoservicios mayoristas,Artículos de limpieza y perfumería,Otros rubros,0.272201,0.256652,-1.554929,10

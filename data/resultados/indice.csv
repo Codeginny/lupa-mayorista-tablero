@@ -1,0 +1,11 @@
+codigo,pregunta,para,archivo,filas
+P01,¿Las ventas crecen de verdad o es la inflación? (variación interanual mes a mes),Todas,p01_crecimiento_real_mensual.csv,72
+P02,"¿Cuánto vendió cada formato por año, en pesos de hoy y sin inflación?",Todas · GDN · Carrefour · Cencosud,p02_ventas_por_anio_movil.csv,8
+P03,¿Dónde están el piso y el techo del consumo en estos cuatro años?,Carrefour · GDN Data Insights,p03_tendencia_piso_y_techo.csv,96
+P04,¿Qué rubros ganan y pierden lugar en la canasta?,GDN PO y Analista Funcional (compras y pricing) · Carrefour,p04_participacion_rubros.csv,21
+P05,¿Qué rubros de alimentos le ganan a la inflación de alimentos?,GDN PO (pricing) · Carrefour · Cencosud,p05_rubros_contra_inflacion.csv,13
+P06,¿Cuánto pesa el canal online en los supermercados y sube con Hot Sale y CyberMonday?,Southbay · OLIVER · ML Marketing,p06_canal_online.csv,48
+P07,"¿Cómo cambia el mix de efectivo, débito, crédito y otros medios?",Mercado Pago · eCommerce y Pagos · Cashea,p07_medios_de_pago.csv,32
+P08,¿La gente pasa del supermercado al mayorista?,GDN · Carrefour · Cencosud,p08_supermercado_contra_mayorista.csv,4
+P09,¿Qué meses venden más que el promedio y qué eventos caen en ellos?,OLIVER (calendario comercial) · Cencosud (retail media),p09_estacionalidad_y_calendario.csv,24
+P10,"Cuando la inflación del mes es más alta, ¿cambia el mix de medios de pago?",Mercado Pago · Cashea · eCommerce y Pagos,p10_inflacion_y_credito.csv,8

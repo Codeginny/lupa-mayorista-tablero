@@ -1,0 +1,14 @@
+formato,rubro,var_corrientes,var_ipc_alimentos,var_real_estimada,le_gana
+Supermercados,Carnes,0.419446,0.338474,0.060496,True
+Supermercados,Verdulería y frutería,0.298639,0.338474,-0.029761,False
+Supermercados,Alimentos preparados y rotisería,0.276993,0.338474,-0.045933,False
+Supermercados,Almacén,0.231135,0.338474,-0.080195,False
+Supermercados,Panadería,0.228698,0.338474,-0.082016,False
+Supermercados,Lácteos,0.217269,0.338474,-0.090554,False
+Supermercados,Bebidas,0.151341,0.338474,-0.139811,False
+Autoservicios mayoristas,Carnes,0.409166,0.338474,0.052815,True
+Autoservicios mayoristas,Almacén,0.283431,0.338474,-0.041124,False
+Autoservicios mayoristas,Lácteos,0.257832,0.338474,-0.060249,False
+Autoservicios mayoristas,Verdulería y frutería,0.247644,0.338474,-0.067861,False
+Autoservicios mayoristas,Panadería,0.186416,0.338474,-0.113606,False
+Autoservicios mayoristas,Bebidas,0.157816,0.338474,-0.134973,False

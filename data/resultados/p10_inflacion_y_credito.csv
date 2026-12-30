@@ -1,0 +1,9 @@
+formato,medio_pago,correlacion_niveles,correlacion_diferencias,pp_por_punto_de_inflacion,meses
+Supermercados,Efectivo,0.433137,0.037465,0.379168,48
+Supermercados,Tarjeta de débito,0.743755,0.133879,0.456907,48
+Supermercados,Tarjeta de crédito,-0.529149,-0.110051,-0.370107,48
+Supermercados,Otros medios,-0.590913,-0.121056,-0.465968,48
+Autoservicios mayoristas,Efectivo,0.491036,-0.032485,0.531233,48
+Autoservicios mayoristas,Tarjeta de débito,0.646364,0.129447,0.456577,48
+Autoservicios mayoristas,Tarjeta de crédito,-0.336905,-0.033162,-0.186802,48
+Autoservicios mayoristas,Otros medios,-0.669334,-0.056543,-0.801007,48

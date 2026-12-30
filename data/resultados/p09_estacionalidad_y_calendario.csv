@@ -1,0 +1,25 @@
+mes,nombre_mes,formato,factor_estacional,sobre_promedio_pct,eventos
+1,enero,Supermercados,1.00003,0.003027,
+1,enero,Autoservicios mayoristas,0.947948,-5.205227,
+2,febrero,Supermercados,0.939812,-6.018756,
+2,febrero,Autoservicios mayoristas,0.924235,-7.576539,
+3,marzo,Supermercados,1.020542,2.05416,
+3,marzo,Autoservicios mayoristas,1.027227,2.722666,
+4,abril,Supermercados,0.959455,-4.054459,
+4,abril,Autoservicios mayoristas,0.966439,-3.356063,
+5,mayo,Supermercados,0.952706,-4.729427,Hot Sale
+5,mayo,Autoservicios mayoristas,0.989642,-1.035808,Hot Sale
+6,junio,Supermercados,0.973181,-2.681859,"Aguinaldo, Día del Padre"
+6,junio,Autoservicios mayoristas,0.988671,-1.132904,"Aguinaldo, Día del Padre"
+7,julio,Supermercados,0.991563,-0.843654,
+7,julio,Autoservicios mayoristas,0.99583,-0.417013,
+8,agosto,Supermercados,0.989214,-1.078584,Día del Niño
+8,agosto,Autoservicios mayoristas,0.984049,-1.595136,Día del Niño
+9,septiembre,Supermercados,0.921046,-7.89542,
+9,septiembre,Autoservicios mayoristas,0.911718,-8.828161,
+10,octubre,Supermercados,0.985568,-1.443158,Día de la Madre
+10,octubre,Autoservicios mayoristas,1.008597,0.859715,Día de la Madre
+11,noviembre,Supermercados,1.011958,1.195825,CyberMonday
+11,noviembre,Autoservicios mayoristas,1.01983,1.982952,CyberMonday
+12,diciembre,Supermercados,1.25853,25.853029,"Aguinaldo, Fiestas de fin de año"
+12,diciembre,Autoservicios mayoristas,1.23497,23.496977,"Aguinaldo, Fiestas de fin de año"
