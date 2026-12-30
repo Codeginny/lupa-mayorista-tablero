@@ -1,0 +1,54 @@
+{
+  "supermercados": {
+    "archivo": "supermercados.csv",
+    "titulo": "Ventas en supermercados",
+    "organismo": "INDEC, publicado por la Subsecretaría de Programación Macroeconómica",
+    "pagina": "https://datos.gob.ar/dataset/ventas-en-supermercados",
+    "url": "https://infra.datos.gob.ar/catalog/sspm/dataset/455/distribution/455.1/download/ventas-totales-supermercados-2.csv",
+    "licencia": "Creative Commons Attribution 4.0 (datos.gob.ar)",
+    "descargado": "2026-12-29",
+    "sha256": "164ac5f46c18fe63d5c684a9828f9ba6ef6054a661616ca8e9bbfbcf8e9b0558",
+    "filas": 118,
+    "primer_periodo": "2017-01-01",
+    "ultimo_periodo": "2026-10-01"
+  },
+  "mayoristas": {
+    "archivo": "mayoristas.csv",
+    "titulo": "Ventas en autoservicios mayoristas",
+    "organismo": "INDEC, publicado por la Subsecretaría de Programación Macroeconómica",
+    "pagina": "https://datos.gob.ar/dataset/ventas-en-autoservicios-mayoristas",
+    "url": "https://infra.datos.gob.ar/catalog/sspm/dataset/456/distribution/456.1/download/ventas-totales-autoservicios-mayoristas.csv",
+    "licencia": "Creative Commons Attribution 4.0 (datos.gob.ar)",
+    "descargado": "2026-12-29",
+    "sha256": "2b026ecb74e7f1189d72df562eb677afee52f389c9fa1f8e68b12b51b6d5afc6",
+    "filas": 118,
+    "primer_periodo": "2017-01-01",
+    "ultimo_periodo": "2026-10-01"
+  },
+  "ipc_general": {
+    "archivo": "ipc_general.csv",
+    "titulo": "Índice de Precios al Consumidor. Nivel general. Base diciembre 2016. Mensual",
+    "organismo": "INDEC, publicado por la Subsecretaría de Programación Macroeconómica",
+    "pagina": "https://datos.gob.ar/dataset/indice-de-precios-al-consumidor-nacional-ipc-base-diciembre-2016",
+    "url": "https://infra.datos.gob.ar/catalog/sspm/dataset/145/distribution/145.3/download/indice-precios-al-consumidor-nivel-general-base-diciembre-2016-mensual.csv",
+    "licencia": "Creative Commons Attribution 4.0 (datos.gob.ar)",
+    "descargado": "2026-12-29",
+    "sha256": "236a022ed28ba1dce13994151b00592632455bc8573134913b1072d2c2ccd06d",
+    "filas": 120,
+    "primer_periodo": "2016-12-01",
+    "ultimo_periodo": "2026-11-01"
+  },
+  "ipc_capitulos": {
+    "archivo": "ipc_capitulos.csv",
+    "titulo": "Índice de Precios al Consumidor por capítulos. Base diciembre 2016. Mensual",
+    "organismo": "INDEC, publicado por la Subsecretaría de Programación Macroeconómica",
+    "pagina": "https://datos.gob.ar/dataset/indice-de-precios-al-consumidor-nacional-ipc-base-diciembre-2016",
+    "url": "https://infra.datos.gob.ar/catalog/sspm/dataset/145/distribution/145.5/download/indice-precios-al-consumidor-apertura-por-capitulos-base-diciembre-2016-mensual.csv",
+    "licencia": "Creative Commons Attribution 4.0 (datos.gob.ar)",
+    "descargado": "2026-12-29",
+    "sha256": "d18acf8d3b57c8514ed3f686455ef983139055983c7868a955db500f9ae9703f",
+    "filas": 120,
+    "primer_periodo": "2016-12-01",
+    "ultimo_periodo": "2026-11-01"
+  }
+}
